@@ -286,11 +286,11 @@
       h("ul", { class: "feature-full" }, (project.features || []).map((f) => h("li", { text: f }))),
       project.futureEnhancements && project.futureEnhancements.length
         ? h(
-            "div",
-            {},
-            h("h3", { text: "Potential future enhancements" }),
-            h("ul", { class: "feature-full" }, project.futureEnhancements.map((f) => h("li", { text: f })))
-          )
+          "div",
+          {},
+          h("h3", { text: "Potential future enhancements" }),
+          h("ul", { class: "feature-full" }, project.futureEnhancements.map((f) => h("li", { text: f })))
+        )
         : null,
       h("h3", { text: "Technologies" }),
       h("ul", { class: "tag-list" }, (project.tags || []).map((t) => h("li", { class: "tag", text: t }))),

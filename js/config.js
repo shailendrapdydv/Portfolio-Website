@@ -6,7 +6,7 @@
  */
 window.PORTFOLIO_CONFIG = {
   // ---------- Profile ----------
-  name: "Shailendra Yadav",
+  name: "Shailendra Prasad Yadav",
   title: "Software Developer",
   headline: "Software Developer | Web Development | AI & Machine Learning Enthusiast",
   heroHeadline: "Building Digital Experiences Through Code, Creativity & Innovation.",
@@ -18,10 +18,10 @@ window.PORTFOLIO_CONFIG = {
   linkedin: "",
 
   // Resume: place a real PDF at this path to enable the download.
-  resumePath: "assets/resume.pdf",
+  resumePath: "",
   // Profile photo: place an image at this path (e.g. "assets/profile.jpg").
   // Leave empty to show the placeholder.
-  profileImage: "",
+  profileImage: "assets/Shailendra_PP.jpeg",
 
   // ---------- Contact form ----------
   // Optional: URL of a backend or form service (Formspree, Netlify Forms,
@@ -46,7 +46,7 @@ window.PORTFOLIO_CONFIG = {
     status: "4th Year — currently enrolled",
     // Editable. Replace these placeholders with your real coursework.
     coursework: [
-      "Add relevant coursework in js/config.js",
+      "Information Technology",
     ],
   },
 
@@ -138,7 +138,7 @@ window.PORTFOLIO_CONFIG = {
       ],
       github: "",
       liveDemo: "",
-      image: "",
+      image: "assets/Healthcare.png",
     },
     {
       id: "expense",
@@ -160,7 +160,7 @@ window.PORTFOLIO_CONFIG = {
       ],
       github: "",
       liveDemo: "",
-      image: "",
+      image: "assets/SmartExpenseTracker.png",
     },
     {
       id: "urlsecurity",
@@ -184,7 +184,7 @@ window.PORTFOLIO_CONFIG = {
       ],
       github: "",
       liveDemo: "",
-      image: "",
+      image: "assets/URLAnalyzer.png",
     },
     {
       id: "wine",
@@ -202,7 +202,7 @@ window.PORTFOLIO_CONFIG = {
       ],
       github: "",
       liveDemo: "",
-      image: "",
+      image: "assets/WinePrediction.png",
     },
   ],
 };
