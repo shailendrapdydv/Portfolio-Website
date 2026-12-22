@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shailendra Yadav | Software Developer</title>
+  <meta name="description" content="Shailendra Yadav is a Software Developer and final-year B.Tech student focused on web development, AI and machine learning." />
+  <meta name="theme-color" content="#0b1020" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d5efc'/%3E%3Ctext x='16' y='22' font-size='14' font-family='monospace' text-anchor='middle' fill='white'%3E%3C/text%3E%3C/svg%3E" />
+  <meta property="og:title" content="Shailendra Yadav | Software Developer" />
+  <meta property="og:description" content="Software Developer | Web Development | AI & Machine Learning Enthusiast" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">SY</span>
+        <span class="brand-name" data-config="name"></span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Software Developer</p>
+          <h1 id="hero-title" class="hero-title" data-config="name"></h1>
+          <p class="hero-headline" data-config="heroHeadline"></p>
+          <p class="hero-intro" data-config="heroIntro"></p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span>View Projects</span>
+            </a>
+            <button class="btn btn-ghost" id="resume-btn" type="button">
+              <span>Download Resume</span>
+            </button>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+          <p class="form-status" id="resume-status" role="status" aria-live="polite"></p>
+
+          <ul class="hero-links" id="hero-links"></ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="false">
+          <div class="profile-frame" id="profile-frame"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 — About</p>
+          <h2 id="about-title" class="section-title">About me</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <div class="photo-placeholder" id="about-photo"></div>
+          </div>
+
+          <div class="about-body reveal">
+            <div id="about-paragraphs"></div>
+
+            <h3 class="sub-title">Technical interests</h3>
+            <ul class="chip-list" id="interests"></ul>
+
+            <h3 class="sub-title">Currently</h3>
+            <p class="muted">Building practical applications, exploring emerging technologies, and improving my technical knowledge.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 — Skills</p>
+          <h2 id="skills-title" class="section-title">Technical skills</h2>
+          <p class="section-lead">Technologies I work with, grouped by area. No proficiency levels are shown.</p>
+        </header>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 — Projects</p>
+          <h2 id="projects-title" class="section-title">Featured projects</h2>
+        </header>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 — Education</p>
+          <h2 id="education-title" class="section-title">Education</h2>
+        </header>
+        <ol class="timeline" id="education-timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">05 — Journey</p>
+          <h2 id="journey-title" class="section-title">Development journey</h2>
+          <p class="section-lead">Learning and project milestones.</p>
+        </header>
+        <ol class="journey-list" id="journey-list"></ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">06 — Contact</p>
+          <h2 id="contact-title" class="section-title">Let's connect</h2>
+          <p class="section-lead">
+            I'm open to conversations about software development, web applications and intelligent technology projects.
+          </p>
+          <ul class="contact-list" id="contact-list"></ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required />
+            <p class="field-error" id="cf-name-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="150" required />
+            <p class="field-error" id="cf-email-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" maxlength="150" required />
+            <p class="field-error" id="cf-subject-error" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="6" maxlength="2000" required></textarea>
+            <p class="field-error" id="cf-message-error" aria-live="polite"></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" id="cf-submit">
+            <span>Send message</span>
+          </button>
+          <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name" data-config="name"></p>
+        <p class="muted small" data-config="title"></p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-links" id="footer-links"></div>
+      <p class="muted small">&copy; <span id="year"></span> <span data-config="name"></span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- ============ PROJECT DETAIL DIALOG ============ -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner" id="dialog-content"></div>
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">&times;</button>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
